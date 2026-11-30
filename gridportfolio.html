@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Assignment6b</title>
+<style>
+	@font-face {
+		font-family: Raleway;
+		src: url("raleway.ttf");
+		font-family: HV Regular;
+		src: url("hvregular.ttf");
+	} #page {
+        width: 100%;
+		background: white;
+		margin: 0 auto;
+	} main {
+        width: 768px;
+        height: 768px;
+        margin: 36px auto;
+        // border: 1px dashed gray;
+        display: grid;
+        grid-gap: 1px;
+        grid-template: repeat(3,256px) / repeat(2,384px);
+	} main img {
+        width: 384px;
+    } main img:nth-child(1) {
+        grid-area: 1/1/2/2;
+    } main img:nth-child(2) {
+        grid-area: 2/1/3/2;
+    } main img:nth-child(3) {
+        grid-area: 3/1/4/2;
+    } main img:nth-child(4) {
+        grid-area: 1/2/2/4;
+    } main p {
+        font: 14pt/1.4em Raleway, sans-serif;
+        margin-bottom: 12px;
+	} #banner {
+        width: 100%;
+		height: 300px;
+	} ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 25pt/2.0em Raleway, sans-serif;
+        list-style: none;
+        float: left;
+        width: 100%;
+        height: 65px;
+        text-align: center;
+        background: #9BA175;
+	}.horizontal-list {
+			display: flex;
+			gap: 3px;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: #FCF8F0;
+	</style>
+	</head>
+
+<body>
+ <div id="page">
+	<img id="banner" src="portfoliobanner.jpg" />
+	</div>
+<div>
+        <ul class="horizontal-list">
+		    <li>HOME</li>
+            <li>ABOUT</li>
+			<li>PORTFOLIO</li>
+			<li>RESOURCES</li>
+			<li>CONTACT</li>
+        </ul>
+	</div>
+<main>
+	<img src="photo-one.jpg">
+	<img src="photo-two.jpg">
+	<img src="photo-three.jpg">
+	<img style="height: 300.5%;" src="photo-four.jpg">
+	</main>
+	
+</body>
+</html>
