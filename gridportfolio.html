@@ -23,6 +23,7 @@
         grid-template: repeat(3,256px) / repeat(2,384px);
 	} main img {
         width: 384px;
+		object-fit: cover;
     } main img:nth-child(1) {
         grid-area: 1/1/2/2;
     } main img:nth-child(2) {
@@ -48,7 +49,7 @@
         height: 65px;
         text-align: center;
         background: #9BA175;
-	}.horizontal-list {
+	} .horizontal-list {
 			display: flex;
 			gap: 3px;
 			list-style: none;
@@ -65,7 +66,7 @@
 
 <body>
  <div id="page">
-	<img id="banner" src="portfoliobanner.jpg" />
+	<img id="banner" src="portfoliobanner.jpg" alt="Portfolio Title Banner"/>
 	</div>
 <div>
         <ul class="horizontal-list">
@@ -77,11 +78,10 @@
         </ul>
 	</div>
 <main>
-	<img src="photo-four.jpg">
-	<img src="photo-two.jpg">
-	<img src="photo-three.jpg">
-	<img style="height: 300.5%;" src="photo-one.jpg">
+	<img src="photo-four.jpg" alt="Ferns of Rotorua New Zealand">
+	<img src="photo-two.jpg" alt="Romantic Wedding Photograph at The Venetian Las Vegas">
+	<img src="photo-three.jpg" alt="Corvin Castle in Hunedoara, Romania at Christmas Time">
+	<img style="height: 300.5%;" src="photo-one.jpg" alt="Gray Cat in a Pot at El Pinto in Albuquerque, New Mexico">
 	</main>
-	
 </body>
 </html>
