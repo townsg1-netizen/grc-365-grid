@@ -15,24 +15,30 @@
 		margin: 0 auto;
 	} main {
 		display: grid;
-        width: 768px;
+        width: 80%;
+		max-width: 1152px;
         height: auto;
-        margin: 36px auto;
+        margin: 36px auto 40px auto;
 		margin-bottom: 40px;
         border: 1px dashed gray;
         grid-gap: 4px;
-        grid-template: repeat(3,256px) / repeat(2,384px);
+		grid-template-rows: repeat(3, 200px);
+		grid-template-columns: repeat (3, 1fr);
 	} main img {
-        width: 384px;
+        width: 100%;
+		height: 100%;
 		object-fit: cover;
+		display: block;
     } main img:nth-child(1) {
-        grid-area: 1/1/2/2;
+        grid-area: 1/1/4/2;
     } main img:nth-child(2) {
-        grid-area: 2/1/3/2;
+        grid-area: 1/2/2/3;
     } main img:nth-child(3) {
-        grid-area: 3/1/4/2;
+        grid-area: 2/2/3/3;
     } main img:nth-child(4) {
-        grid-area: 1/2/2/4;
+        grid-area: 3/2/4/3;
+	 } main img:nth-child(5) {
+        grid-area: 1/3/4/4;
     } main p {
         font: 14pt/1.4em Raleway, sans-serif;
         margin-bottom: 12px;
@@ -103,7 +109,8 @@
 	<img src="photo-four.jpg" alt="Ferns of Rotorua New Zealand">
 	<img src="photo-two.jpg" alt="Romantic Wedding Photograph at The Venetian Las Vegas">
 	<img src="photo-three.jpg" alt="Corvin Castle in Hunedoara, Romania at Christmas Time">
-	<img style="height: 300.5%;" src="photo-one.jpg" alt="Gray Cat in a Pot at El Pinto in Albuquerque, New Mexico">
+	<img src="photo-one.jpg" alt="Gray Cat in a Pot at El Pinto in Albuquerque, New Mexico">
+	<img src="photo-five.jpg" alt="text">
 </main>
 </div>
 <div class="title">
