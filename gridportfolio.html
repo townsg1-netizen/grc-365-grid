@@ -61,6 +61,21 @@
         text-decoration: none;
     } li:hover, a li:hover {
         background: #FCF8F0;
+	}.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px; 
+  padding: 15px;
+    }.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+	} h2 {
+		font: italic 100pt/.1em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
 	</style>
 	</head>
 
@@ -83,5 +98,14 @@
 	<img src="photo-three.jpg" alt="Corvin Castle in Hunedoara, Romania at Christmas Time">
 	<img style="height: 300.5%;" src="photo-one.jpg" alt="Gray Cat in a Pot at El Pinto in Albuquerque, New Mexico">
 	</main>
+<div class="gallery">
+  <h2>SCREENPRINTS</h2>
+  <img src="sharkflower.jpg" alt="Fragile Peace">
+  <img src="balance.jpg" alt="Balance">
+  <img src="rage.jpg" alt="Feminine Rage">
+  <img src="fierce.jpg" alt="Fierce Connection">
+  <img src="harmony.jpg" alt="Harmony">
+  <img src="bats.jpg" alt="Baby Bat">
+</div>
 </body>
 </html>
